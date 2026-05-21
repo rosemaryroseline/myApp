@@ -1,0 +1,8 @@
+
+function Mine(){
+var name="rose"
+name=10
+console.log(name)
+}
+
+Mine()

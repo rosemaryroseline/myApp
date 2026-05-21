@@ -1,0 +1,76 @@
+<form [formGroup]="myForm" (ngSubmit)="onSubmit()">
+   <div>
+     <label for="">Name
+        <input type="text" formControlName="Name">
+    </label>
+    <small *ngIf="myForm.get('Name')?.invalid && myForm.get('Name')?.touched"> Name is required</small>
+   
+   </div>
+<br>
+    <div>
+         <label for="">Email
+        <input type="email" formControlName="Email">
+    </label>
+    <small *ngIf="myForm.get('Email')?.invalid && myForm.get('Email')?.touched">Email is required</small>
+    </div>
+    <br>
+       <div>
+         <label for="">Department
+        <input type="text" formControlName="Department">
+    </label>
+    <small *ngIf="myForm.get('Department')?.invalid && myForm.get('Department')?.touched">Email is Department</small>
+    </div>
+    <br>
+    <label for="">Salary
+        <input type="number" formControlName="Salary">
+    </label>
+    <br>
+ <label for="">Number
+        <input type="number" formControlName="Number">
+    </label>
+    <br>
+    <button type="submit">submit</button>
+</form>
+
+<li *ngFor="let data of MyData">
+<h5>{{data.Name}}</h5>
+</li>
+
+<table border="1">
+<thead>
+    <tr><th>Name</th>
+   <th>Email</th>
+   <th>Number</th></tr>
+</thead>
+<tbody *ngFor="let data of MyData">
+    <td>{{data.Name}}</td>
+    <td>{{data.Email}}</td>
+    <td>{{data.Number}}</td>
+</tbody>
+</table>
+
+<input type="radio" value="singer" [(ngModel)]="selectType" >singer
+<input type="radio" value="dancer" [(ngModel)]="selectType">dancer
+
+<ng-container *ngIf="selectType=='singer';else danceTemplate">
+    <form >
+        <label for="">Singer name
+            <input type="text" name="" id="">
+        </label>
+        <label for="">song
+            <input type="text" name="" id="">
+        </label>
+    </form>
+</ng-container>
+
+
+<ng-template #danceTemplate>
+    <form action="">
+        <label for="">Dancer name
+            <input type="text" name="" id="">
+        </label>
+        <label for="">Dance name
+            <input type="text" name="" id="">
+        </label>
+    </form>
+</ng-template>

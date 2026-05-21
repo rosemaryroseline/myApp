@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "1093",
+      "Name": " rose",
+      "Email": "rosemaryrdx@gmail.com",
+      "Password": "sweety"
+    },
+    {
+      "id": "bbc2",
+      "Name": "sneha",
+      "Email": "sneha@gmail.com",
+      "Password": "sneha",
+      "Gender": "female"
+    },
+    {
+      "id": "d0fb",
+      "Name": "sgvdr",
+      "Email": "sfsgr",
+      "Number": 357578
+    }
+  ]
+}
