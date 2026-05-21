@@ -1,0 +1,19 @@
+trigger: none
+
+pool:
+  vmImage: ubuntu-latest
+
+resources:
+  pipelines:
+  - pipeline: buildPipeline
+    source: frontend-build-pipeline
+    trigger: true
+
+steps:
+
+- download: buildPipeline
+  artifact: angular-build
+
+- script: |
+    echo "Deploying Angular Application"
+  displayName: 'Deploy Angular App'
